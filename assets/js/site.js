@@ -428,11 +428,7 @@
 
   function buildInquiryMessage(values) {
     const lines = [
-      '안녕하세요. 바이어스 축의대 운영 문의드립니다.',
-      '',
-      '아래 내용으로 이용 가능 여부 확인 부탁드립니다.',
-      '',
-      '[ 예약 안내 양식 ]',
+      '예약 문의드립니다.',
       '',
       '1. 예식일 / 시간 : ' + buildWeddingDateTime(values),
       '2. 예약자 / 연락처 : ' + values.contactInfo,
