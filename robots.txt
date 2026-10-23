@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+# GPTBot is used for model training. Keep it blocked until a separate
+# training-use policy is approved; this does not block OAI-SearchBot.
+User-agent: GPTBot
+Disallow: /
+
+Sitemap: https://byus-yourday.github.io/sitemap.xml
